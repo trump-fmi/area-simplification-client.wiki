@@ -6,6 +6,12 @@ This pages specifies the HTTP interface to be used for the communication between
 ## Description
 Requests a collection of drawable features from the server which corresponds to areas of a certain type that are available in a given section of the map. The map section thereby is described by a rectangular bounding box.
 
+***
+
+# Requesting simplified areas for a given map section
+## Description
+Requests a collection of drawable features from the server which corresponds to areas of a certain type that are available in a given section of the map. The map section thereby is described by a rectangular bounding box.
+
 ## Reference
 ### Request
 **Method**: `GET`  
@@ -17,6 +23,7 @@ Requests a collection of drawable features from the server which corresponds to 
 * `x_max`: Longitude value, defining the right edge of the bounding box (float, may be negative)
 * `y_min`: Latitude value, defining the lower edge of the bounding box (float, may be negative)
 * `y_max`: Latitude value, defining the upper edge of the bounding box (float, may be negative)
+* `zoom`: Current zoom value
 
 ### Response
 **Content-Type**: `application/json`  
