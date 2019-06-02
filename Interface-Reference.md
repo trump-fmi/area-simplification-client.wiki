@@ -18,9 +18,16 @@ Parameter `type`: The type of which the requested areas have to be (e.g. `countr
 
 ### Response
 **Content-Type**: `application/json`
+**Body**:  
 ```javascript
 {  
    "type":"FeatureCollection",
+   "crs":{  
+      "type":"name",
+      "properties":{  
+         "name":"urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+   },
    "features":[  
       {  
          "type":"Feature",
@@ -58,13 +65,7 @@ Parameter `type`: The type of which the requested areas have to be (e.g. `countr
             "t":0.8483360157610703
          }
       }
-   ],
-   "crs":{  
-      "type":"name",
-      "properties":{  
-         "name":"urn:ogc:def:crs:OGC:1.3:CRS84"
-      }
-   }
+   ]
 }
 ```
 
