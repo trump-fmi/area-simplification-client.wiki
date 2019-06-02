@@ -4,9 +4,8 @@ This pages specifies the HTTP interface that is supposed to be used for the comm
 
 # Simplified areas for a given map section
 **Request:**
-URL: `/area/{type}`
-sdf
-Method: `GET`
+* URL: `/area/{type}`
+* Method: `GET`
 
 
 
