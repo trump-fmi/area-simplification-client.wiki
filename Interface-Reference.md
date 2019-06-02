@@ -17,7 +17,7 @@ Parameter `type`: The type of which the requested areas have to be (e.g. `countr
 * `y_max`: Latitude value, defining the upper edge of the bounding box (float, may be negative)
 
 ### Response
-**Content-Type**: `application/json`
+**Content-Type**: `application/json`  
 **Body**:  
 ```javascript
 {  
@@ -45,24 +45,6 @@ Parameter `type`: The type of which the requested areas have to be (e.g. `countr
             "osm":1674026139,
             "prio":103817,
             "t":11.775877969464476
-         }
-      },
-      {  
-         "type":"Feature",
-         "id":1634285386,
-         "geometry":{  
-            "type":"Point",
-            "coordinates":[  
-               9.0840067,
-               48.75186050000001
-            ]
-         },
-         "properties":{  
-            "lbl_fac":12,
-            "name":"Büsnau",
-            "osm":1634285386,
-            "prio":59532,
-            "t":0.8483360157610703
          }
       }
    ]
