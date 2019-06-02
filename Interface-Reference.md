@@ -8,10 +8,10 @@ Requests a collection of drawable features from the server which correspond to a
 
 ## Reference
 ### Request
-**URL**: `/area/{type}`  
-Parameter `type`: The type of which the requested areas have to be (e.g. `countries`)  
 **Method**: `GET`  
 **Accept**: `application/json`  
+**URL**: `/area/{type}?x_min=9.014453887939453&x_max=9.372539520263672&y_min=48.68019411178844&y_max=48.89891951670819`  
+Parameter `type`: The type of which the requested areas have to be (e.g. `countries`)  
 **Query parameters**:  
 * `x_min`: Longitude value, defining the left edge of the bounding box (float, may be negative)
 * `x_max`: Longitude value, defining the right edge of the bounding box (float, may be negative)
@@ -51,7 +51,7 @@ Parameter `type`: The type of which the requested areas have to be (e.g. `countr
             "color":"#FF0000",        //Fill color for the polygon
             "border-color":"#FFFF00", //Color of the border
             "opacity":0.5             //Opacity of the area [0-1]
-            //... (additional meta data if available)
+            //... additional meta data (if available)
          }
       }
    ]
