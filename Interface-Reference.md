@@ -3,7 +3,7 @@ This pages specifies the HTTP interface to be used for the communication between
 ***
 
 # Simplified areas for a given map section
-Requests a list of drawable features from the server which correspond to areas of a certain type available in a given section of the map. The map section thereby is described by a rectangular bounding box.
+Requests a collection of drawable features from the server which correspond to areas of a certain type available in a given section of the map. The map section thereby is described by a rectangular bounding box.
 ## Reference
 ### Request
 **URL**: `/area/{type}`  
@@ -18,6 +18,55 @@ Parameter `type`: The type of which the requested areas have to be (e.g. `countr
 
 ### Response
 **Content-Type**: `application/json`
+```javascript
+{  
+   "type":"FeatureCollection",
+   "features":[  
+      {  
+         "type":"Feature",
+         "id":1674026139,
+         "geometry":{  
+            "type":"Point",
+            "coordinates":[  
+               9.180013200000001,
+               48.7784485
+            ]
+         },
+         "properties":{  
+            "lbl_fac":24,
+            "name":"Stuttgart",
+            "osm":1674026139,
+            "prio":103817,
+            "t":11.775877969464476
+         }
+      },
+      {  
+         "type":"Feature",
+         "id":1634285386,
+         "geometry":{  
+            "type":"Point",
+            "coordinates":[  
+               9.0840067,
+               48.75186050000001
+            ]
+         },
+         "properties":{  
+            "lbl_fac":12,
+            "name":"Büsnau",
+            "osm":1634285386,
+            "prio":59532,
+            "t":0.8483360157610703
+         }
+      }
+   ],
+   "crs":{  
+      "type":"name",
+      "properties":{  
+         "name":"urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+   }
+}
+```
 
 ## Example
 
