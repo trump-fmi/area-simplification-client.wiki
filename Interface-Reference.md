@@ -36,7 +36,7 @@ Requests a list of available area types from the server. Each of those types rep
 
 ***
 
-# Requesting simplified areas for a given map section
+# Requesting simplified areas for a map section
 ## Description
 Requests a collection of drawable features from the server which corresponds to areas of a certain type that are available in a given section of the map. The map section thereby is described by a rectangular bounding box. In addition, the current zoom value is passed to the server.
 
