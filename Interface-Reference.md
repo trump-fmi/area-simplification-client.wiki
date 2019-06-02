@@ -31,7 +31,7 @@ Requests a collection of drawable features from the server which correspond to a
          "name":"urn:ogc:def:crs:OGC:1.3:CRS84"     //Coordinate system to use
       }
    },
-   "features":[  
+   "features":[                                     //Array of features
       {  
          "type":"Feature",
          "geometry":{  
@@ -47,10 +47,10 @@ Requests a collection of drawable features from the server which correspond to a
             ]
          },
          "properties":{  
-            "name":"Stuttgart",       //Name of the area
-            "color":"#FF0000",        //Fill color for the polygon
-            "border-color":"#FFFF00", //Color of the border
-            "opacity":0.5             //Opacity of the area [0-1]
+            "name":"Stuttgart",               //Name of the area
+            "color":"#FF0000",                //Fill color for the polygon
+            "border-color":"#FFFF00",         //Color of the border
+            "opacity":0.5                     //Opacity of the area [0-1]
             //... additional meta data (if available)
          }
       }
