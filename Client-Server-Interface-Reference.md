@@ -3,17 +3,17 @@ This pages specifies the HTTP interface to be used for the communication between
 ***
 
 # Simplified areas for a given map section
-Requests a list of drawable features from the server which correspond to areas of a certain type available in a given section of the map.
+Requests a list of drawable features from the server which correspond to areas of a certain type available in a given section of the map. The map section thereby is described by a rectangular bounding box.
 ## Reference
 ### Request
 **URL**: `/area/{type}`  
-        Parameter `type`: The type of which the requested areas have to be (e.g. `countries`)  
+Parameter `type`: The type of which the requested areas have to be (e.g. `countries`)  
 **Method**: `GET`  
 **Query string parameters**:  
-* `x_min`: Part of the 
-* `x_max`:
-* `y_min`:
-* `y_max`:
+* `x_min`: Longitude value, defining the left edge of the bounding box (float, may be negative)
+* `x_max`: Longitude value, defining the right edge of the bounding box (float, may be negative)
+* `y_min`: Latitude value, defining the lower edge of the bounding box (float, may be negative)
+* `y_max`: Latitude value, defining the upper edge of the bounding box (float, may be negative)
 
 ### Response
 asdf
