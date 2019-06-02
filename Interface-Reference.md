@@ -4,7 +4,7 @@ This pages specifies the HTTP interface to be used for the communication between
 
 # Simplified areas for a given map section
 ## Description
-Requests a collection of drawable features from the server which corresponds to areas of a certain type that are available in a given section of the map. The map section thereby is described by a rectangular bounding box.
+Requests a collection of drawable features from the server which corresponds to areas of a certain type that are available in a given section of the map. The map section thereby is described by a rectangular bounding box. In addition, the current zoom value is passed to the server.
 
 ***
 
