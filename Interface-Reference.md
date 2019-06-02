@@ -18,17 +18,17 @@ Requests a list of available area types from the server. Each of those types rep
 **Body**:  
 ```javascript
 {  
-   "pathPrefix":"area",
-   "endpoints":[  
+   "pathPrefix":"area",                    //Path prefix to be used for requesting areas
+   "endpoints":[                           //List of endpoints (one endpoint per type)
       {  
-         "name":"Countries",
-         "description":"Country borders",
-         "uri":"countries"
+         "name":"Countries",               //Name of the type to display
+         "description":"Country borders",  //Description
+         "key":"countries"                 //Key to use to address this type (see request below)
       },
       {  
          "name":"Oceans",
          "description":"Oceans of the world",
-         "uri":"oceans"
+         "key":"oceans"
       },
    ]
 }
