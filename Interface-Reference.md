@@ -9,6 +9,7 @@ Requests a list of drawable features from the server which correspond to areas o
 **URL**: `/area/{type}`  
 Parameter `type`: The type of which the requested areas have to be (e.g. `countries`)  
 **Method**: `GET`  
+**Accept**: `application/json`
 **Query parameters**:  
 * `x_min`: Longitude value, defining the left edge of the bounding box (float, may be negative)
 * `x_max`: Longitude value, defining the right edge of the bounding box (float, may be negative)
@@ -16,7 +17,7 @@ Parameter `type`: The type of which the requested areas have to be (e.g. `countr
 * `y_max`: Latitude value, defining the upper edge of the bounding box (float, may be negative)
 
 ### Response
-asdf
+**Content-Type**: `application/json`
 
 ## Example
 
