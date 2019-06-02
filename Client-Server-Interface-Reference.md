@@ -6,14 +6,14 @@ This pages specifies the HTTP interface to be used for the communication between
 Requests a list of drawable features from the server which correspond to areas of a certain type available in a given section of the map.
 ## Reference
 ### Request
-* URL: `/area/{type}`
-  * Parameter `type`: The type of which the requested areas have to be (e.g. `countries`)
-* Method: `GET`
-* Query string parameters:
-  * `x_min`: Part of the 
-  * `x_max`:
-  * `y_min`:
-  * `y_max`:
+**URL**: `/area/{type}`
+Parameter `type`: The type of which the requested areas have to be (e.g. `countries`)
+**Method**: `GET`
+**Query string parameters**:
+* `x_min`: Part of the 
+* `x_max`:
+* `y_min`:
+* `y_max`:
 
 ### Response
 asdf
