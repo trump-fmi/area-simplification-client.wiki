@@ -37,17 +37,29 @@ Parameter `type`: The type of which the requested areas have to be (e.g. `countr
          "id":1674026139,
          "geometry":{  
             "type":"Polygon",
-            "coordinates":[  
-               9.180013200000001,
-               48.7784485
+            ""coordinates":[  
+               [  
+                  [  
+                     48.728393,
+                     9.212838
+                  ],
+                  [  
+                     48.781225,
+                     9.308429
+                  ],
+                  [  
+                     48.783514,
+                     9.292636
+                  ]
+               ]
             ]
          },
          "properties":{  
-            "lbl_fac":24,
             "name":"Stuttgart",
-            "osm":1674026139,
-            "prio":103817,
-            "t":11.775877969464476
+            "color":"#FF0000",
+            "opacity":0.5
+            ... 
+            (additional meta data if available)
          }
       }
    ]
