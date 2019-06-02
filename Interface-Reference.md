@@ -10,7 +10,7 @@ Requests a list of available area types from the server. Each of those types rep
 ### Request
 **Method**: `GET`  
 **Accept**: `application/json`  
-**URL**: `/areaTypes
+**URL**: `/areaTypes`  
 **Parameters**: None  
 
 ### Response
