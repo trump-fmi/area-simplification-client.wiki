@@ -9,7 +9,7 @@ Requests a list of drawable features from the server which correspond to areas o
 * URL: `/area/{type}`
   * Parameter `type`: The type of which the requested areas have to be (e.g. `countries`)
 * Method: `GET`
-* Parameters:
+* Query string parameters:
   * `x_min`: Part of the 
   * `x_max`:
   * `y_min`:
