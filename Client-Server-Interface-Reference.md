@@ -4,7 +4,8 @@ This pages specifies the HTTP interface to be used for the communication between
 
 # Simplified areas for a given map section
 Requests a list of drawable features from the server which correspond to areas of a certain type available in a given section of the map.
-## Request
+## Reference
+### Request
 * URL: `/area/{type}`
   * Parameter `type`: The type of which the requested areas have to be (e.g. `countries`)
 * Method: `GET`
@@ -14,7 +15,7 @@ Requests a list of drawable features from the server which correspond to areas o
   * `y_min`:
   * `y_max`:
 
-## Response
+### Response
 asdf
 
 ## Example
