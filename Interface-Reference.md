@@ -28,38 +28,30 @@ Parameter `type`: The type of which the requested areas have to be (e.g. `countr
    "crs":{  
       "type":"name",
       "properties":{  
-         "name":"urn:ogc:def:crs:OGC:1.3:CRS84"
+         "name":"urn:ogc:def:crs:OGC:1.3:CRS84"     //Coordinate system to use
       }
    },
    "features":[  
       {  
          "type":"Feature",
-         "id":1674026139,
          "geometry":{  
             "type":"Polygon",
-            ""coordinates":[  
+            "coordinates":[       //Array of array of coordinate tuples [lon, lat]
                [  
-                  [  
-                     48.728393,
-                     9.212838
-                  ],
-                  [  
-                     48.781225,
-                     9.308429
-                  ],
-                  [  
-                     48.783514,
-                     9.292636
-                  ]
+                  [9.212838, 48.728393],
+                  [9.274101, 48.788067],
+                  [9.133223, 48.853727],
+                  [9.079837, 48.753767],
+                  [9.190256, 48.694945]
                ]
             ]
          },
          "properties":{  
-            "name":"Stuttgart",
-            "color":"#FF0000",
-            "opacity":0.5
-            ... 
-            (additional meta data if available)
+            "name":"Stuttgart",       //Name of the area
+            "color":"#FF0000",        //Fill color for the polygon
+            "border-color":"#FFFF00", //Color of the border
+            "opacity":0.5             //Opacity of the area [0-1]
+            //... (additional meta data if available)
          }
       }
    ]
