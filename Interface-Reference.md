@@ -20,7 +20,7 @@ Requests a collection of drawable features from the server which correspond to a
 
 ### Response
 **Content-Type**: `application/json`  
-**Content**: FeatureCollection
+**Content**: FeatureCollection  
 **Body**:  
 ```javascript
 {  
