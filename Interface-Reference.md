@@ -23,7 +23,7 @@ Requests a collection of drawable features from the server which corresponds to 
 * `x_max`: Longitude value, defining the right edge of the bounding box (float, may be negative)
 * `y_min`: Latitude value, defining the lower edge of the bounding box (float, may be negative)
 * `y_max`: Latitude value, defining the upper edge of the bounding box (float, may be negative)
-* `zoom`: Current zoom value
+* `zoom`: Zoom value (float, [0, 28])
 
 ### Response
 **Content-Type**: `application/json`  
@@ -56,7 +56,7 @@ Requests a collection of drawable features from the server which corresponds to 
             "name":"Stuttgart",               //Name of the area
             "color":"#FF0000",                //Fill color for the polygon
             "border-color":"#FFFF00",         //Color of the border
-            "opacity":0.5                     //Opacity of the area [0-1]
+            "opacity":0.5                     //Opacity of the area [0, 1]
             //... additional meta data (if available)
          }
       }
