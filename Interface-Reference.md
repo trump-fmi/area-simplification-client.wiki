@@ -1,16 +1,44 @@
-This pages specifies the HTTP interface to be used for the communication between the client and the corresponding area simplification server.
+This pages specifies the HTTP interface that is supposed to be used for the communication between the client and the corresponding area simplification server.
 
 ***
 
-# Simplified areas for a given map section
+# Requesting available area types
 ## Description
-Requests a collection of drawable features from the server which corresponds to areas of a certain type that are available in a given section of the map. The map section thereby is described by a rectangular bounding box. In addition, the current zoom value is passed to the server.
+Requests a list of available area types from the server. Each of those types represents an endpoint that may be addressed by the client in order to retrieve area-related data for this type (e.g. countries, water, ...).
+
+## Reference
+### Request
+**Method**: `GET`  
+**Accept**: `application/json`  
+**URL**: `/areaTypes
+**Parameters**: None  
+
+### Response
+**Content-Type**: `application/json`  
+**Body**:  
+```javascript
+{  
+   "pathPrefix":"area",
+   "endpoints":[  
+      {  
+         "name":"Countries",
+         "description":"Country borders",
+         "uri":"countries"
+      },
+      {  
+         "name":"Oceans",
+         "description":"Oceans of the world",
+         "uri":"oceans"
+      },
+   ]
+}
+```
 
 ***
 
 # Requesting simplified areas for a given map section
 ## Description
-Requests a collection of drawable features from the server which corresponds to areas of a certain type that are available in a given section of the map. The map section thereby is described by a rectangular bounding box.
+Requests a collection of drawable features from the server which corresponds to areas of a certain type that are available in a given section of the map. The map section thereby is described by a rectangular bounding box. In addition, the current zoom value is passed to the server.
 
 ## Reference
 ### Request
