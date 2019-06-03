@@ -67,6 +67,7 @@ Requests a collection of drawable features from the server which corresponds to 
    },
    "features":[                                     //Array of features
       {  
+         "id":12345                                 //ID that identifies this feature
          "type":"Feature",
          "geometry":{  
             "type":"Polygon",
