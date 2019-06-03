@@ -29,7 +29,7 @@ Requests a list of available area types from the server. Each of those types rep
          "name":"Oceans",
          "description":"Oceans of the world",
          "key":"oceans"
-      },
+      }
    ]
 }
 ```
